@@ -6,9 +6,9 @@ Built by Max Yao for WAICY 2026.
 
 | | |
 | --- | --- |
-| **Website** | https://myaxone.github.io/Meddispense-WAICY-26-Max-Yao/ |
-| **App demo, touchscreen** | https://myaxone.github.io/Meddispense-WAICY-26-Max-Yao/app/ |
-| **App demo, phone** | https://myaxone.github.io/Meddispense-WAICY-26-Max-Yao/app/#phone |
+| **Website** | https://myaxone.github.io/MedDispense-PAIC/ |
+| **App demo, touchscreen** | https://myaxone.github.io/MedDispense-PAIC/app/ |
+| **App demo, phone** | https://myaxone.github.io/MedDispense-PAIC/app/#phone |
 
 ![The MedDispense prototype](assets/prototype-front.jpg)
 
