@@ -2,13 +2,13 @@
 
 A home medication dispenser for older adults who live alone. It reminds them in a familiar voice, drops the right pills at the right time, checks with a camera that the pills were taken, and tells a caregiver when something is wrong.
 
-Built by Max Yao for WAICY 2026.
+Built by Max Yao for PAIC 2026.
 
 | | |
 | --- | --- |
-| **Website** | https://myaxone.github.io/Meddispense-WAICY-26-Max-Yao/ |
-| **App demo, touchscreen** | https://myaxone.github.io/Meddispense-WAICY-26-Max-Yao/app/ |
-| **App demo, phone** | https://myaxone.github.io/Meddispense-WAICY-26-Max-Yao/app/#phone |
+| **Website** | https://myaxone.github.io/MedDispense-PAIC/ |
+| **App demo, touchscreen** | https://myaxone.github.io/MedDispense-PAIC/app/ |
+| **App demo, phone** | https://myaxone.github.io/MedDispense-PAIC/app/#phone |
 
 ![The MedDispense prototype](assets/prototype-front.jpg)
 
