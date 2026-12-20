@@ -2,7 +2,7 @@
 
 A home medication dispenser for older adults who live alone. It reminds them in a familiar voice, drops the right pills at the right time, checks with a camera that the pills were taken, and tells a caregiver when something is wrong.
 
-Built by Max Yao for WAICY 2026.
+Built by Max Yao for PAIC 2026.
 
 | | |
 | --- | --- |
