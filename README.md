@@ -6,10 +6,10 @@ Built by Max Yao for US Presidential SI Challenge 2026.
 
 | | |
 | --- | --- |
-| **Website** | https://myaxone.github.io/Meddispense-WAICY-26-Max-Yao/ |
-| **App demo, touchscreen** | https://myaxone.github.io/Meddispense-WAICY-26-Max-Yao/app/ |
-| **App demo, phone** | https://myaxone.github.io/Meddispense-WAICY-26-Max-Yao/app/#phone |
-| **Slides** | https://myaxone.github.io/Meddispense-WAICY-26-Max-Yao/slides/ (the website as a presentation, with the 3D model, AI drawings and live app demo; arrow keys to move, F for full screen, G for the slide list) |
+| **Website** | https://myaxone.github.io/MedDispense-PAIC/ |
+| **App demo, touchscreen** | https://myaxone.github.io/MedDispense-PAIC/app/ |
+| **App demo, phone** | https://myaxone.github.io/MedDispense-PAIC/app/#phone |
+| **Slides** | https://myaxone.github.io/MedDispense-PAIC/slides/ (the website as a presentation, with the 3D model, AI drawings and live app demo; arrow keys to move, F for full screen, G for the slide list) |
 
 ![The MedDispense prototype](assets/prototype-front.jpg)
 
